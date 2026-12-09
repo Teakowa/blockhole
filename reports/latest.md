@@ -1,5 +1,5 @@
 # Latest run
 
 - Mode: generated
-- Evaluated at: 2026-12-08T20:27:58.231474062+00:00
-- Active blocked IPs: 481
+- Evaluated at: 2026-12-09T05:46:22.471236542+00:00
+- Active blocked IPs: 478
